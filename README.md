@@ -24,4 +24,4 @@ The master's thesis has been completed. We are now expanding the benchmark and e
 
 **The source repository is temporarily private while this work is being prepared for submission.** This public repository provides an overview of the project.
 
-[View the project overview (PDF)](GeoXAI_Benchmark_Project_Overview_v3.pdf)
+The [project overview (PDF)](GeoXAI_Benchmark_Project_Overview_v3.pdf) is a condensed and updated version of my master's thesis defense presentation. It shows how the question bank is built and how the web console compares five evaluation conditions and traces individual answers back to their evidence.
